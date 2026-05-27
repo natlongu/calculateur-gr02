@@ -3,5 +3,4 @@ def calculer_tva(prix_ht: float) -> float:
 
 prix_ttc = calculer_tva(100)
 print (f"Prix TTC: {prix_ttc}")
-
-
+print("toto")
